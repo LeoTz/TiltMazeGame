@@ -12,6 +12,9 @@ A FreeRTOS-based tilt maze game running on STM32L476 with joystick control, dual
 	- USART2: Logging (115200)
 - Game Flow: Press button → countdown → play → victory sensor on `PC12` → buzzer tone → LCD shows status.
 
+## Demo Video
+[Click here to watch the demo video](https://drive.google.com/file/d/1iWeTChCcr7FjXhSzUb6nFg1-MdFsz41n/view?usp=sharing)
+
 ## Hardware Wiring
 - Joystick: Connect X/Y outputs to ADC inputs used in code; 3.3V and GND.
 - Servos: 5V supply; signals to PA8 (X) and PA9 (Y). Common GND with MCU.
@@ -49,3 +52,5 @@ Joystick calibration values (`joy_cal`) live in `main.c`. Adjust `x/y_min`, `x/y
 
 ## Licenses
 ST HAL and FreeRTOS licenses are included under `Drivers/` and `Middlewares/`.
+
+ 
