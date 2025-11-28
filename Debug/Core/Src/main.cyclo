@@ -1,0 +1,12 @@
+../Core/Src/main.c:85:10:Read_ADC_Channel	1
+../Core/Src/main.c:97:6:Read_Calibrated_Joystick	8
+../Core/Src/main.c:156:10:Map_to_Servo_Angle_Limited	1
+../Core/Src/main.c:161:6:Set_Servo_X_Angle	2
+../Core/Src/main.c:181:6:Set_Servo_Y_Angle	2
+../Core/Src/main.c:198:6:play_tone	1
+../Core/Src/main.c:209:6:play_victory_tone	1
+../Core/Src/main.c:226:6:I2C_Scan	3
+../Core/Src/main.c:254:5:main	1
+../Core/Src/main.c:350:6:SystemClock_Config	4
+../Core/Src/main.c:399:6:PeriphCommonClock_Config	2
+../Core/Src/main.c:429:6:Error_Handler	1

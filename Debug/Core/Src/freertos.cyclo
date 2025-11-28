@@ -1,0 +1,11 @@
+../Core/Src/freertos.c:154:10:Read_ADC2_Channel	1
+../Core/Src/freertos.c:205:6:MX_FREERTOS_Init	7
+../Core/Src/freertos.c:293:6:StartDefaultTask	1
+../Core/Src/freertos.c:308:5:__io_putchar	1
+../Core/Src/freertos.c:315:6:StartJoystickTask	2
+../Core/Src/freertos.c:347:6:StartServoTask	2
+../Core/Src/freertos.c:423:6:StartVictorySensorTask	5
+../Core/Src/freertos.c:462:6:StartBuzzerTask	2
+../Core/Src/freertos.c:478:6:StartLCDTask	7
+../Core/Src/freertos.c:538:6:StartGameManagerTask	5
+../Core/Src/freertos.c:605:6:HAL_GPIO_EXTI_Callback	3
